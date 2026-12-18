@@ -1,6 +1,4 @@
 {
-	"name": "camerashaker",
-	"tree": {
-		"$path": "src"
-	}
-  }
+  "name": "CameraShaker",
+  "tree": { "$path": "src" }
+}

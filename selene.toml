@@ -2,4 +2,5 @@ std = "roblox+testez"
 
 [lints]
 multiple_statements = "allow"
-parenthese_conditions = "allow"
+incorrect_standard_library_use = "allow"
+global_usage = "allow"

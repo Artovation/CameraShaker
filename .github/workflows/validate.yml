@@ -1,0 +1,10 @@
+name: Validate package
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    uses: Artovation/Package-Template/.github/workflows/package.yml@main
+    secrets:
+      REPO_ACCESS_TOKEN: ${{ secrets.REPO_ACCESS_TOKEN }}
+      WALLY_AUTH: ${{ secrets.WALLY_AUTH }}

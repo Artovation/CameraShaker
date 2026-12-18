@@ -1,0 +1,20 @@
+{
+	"languageMode": "strict",
+	"lintErrors": false,
+	"lint": {
+		"DeprecatedApi": false
+	},
+	"globals": [
+		"describe",
+		"it",
+		"itFOCUS",
+		"itSKIP",
+		"FOCUS",
+		"SKIP",
+		"expect",
+		"beforeAll",
+		"beforeEach",
+		"afterAll",
+		"afterEach"
+	]
+}

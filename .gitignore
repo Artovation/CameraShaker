@@ -1,4 +1,11 @@
-*.code-workspace
-roblox.toml
-Packages
-DevPackages
+/Packages/
+/DevPackages/
+/ServerPackages/
+/.prism/
+*.rbxl
+*.rbxl.lock
+*.rbxm
+sourcemap.json
+globalTypes.d.luau
+.DS_Store
+!/worlds/**/*.rbxm

@@ -4,8 +4,8 @@ registry = "test"
 
 [[package]]
 name = "cloud-entertainment/camerashaker"
-version = "1.0.0"
-dependencies = []
+version = "1.0.3"
+dependencies = [["TestEZ", "roblox/testez@0.4.1"]]
 
 [[package]]
 name = "roblox/testez"

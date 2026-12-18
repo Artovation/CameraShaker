@@ -1,66 +1,72 @@
-[[afterAll.args]]
-type = "function"
+[selene]
+name = "testez"
 
-[[afterEach.args]]
-type = "function"
+[describe]
+args = [
+    { type = "string" },
+    { type = "function" },
+]
 
-[[beforeAll.args]]
-type = "function"
+[it]
+args = [
+    { type = "string" },
+    { type = "function" },
+]
 
-[[beforeEach.args]]
-type = "function"
+[itFOCUS]
+args = [
+    { type = "string" },
+    { type = "function" },
+]
 
-[[describe.args]]
-type = "string"
-
-[[describe.args]]
-type = "function"
-
-[[describeFOCUS.args]]
-type = "string"
-
-[[describeFOCUS.args]]
-type = "function"
-
-[[describeSKIP.args]]
-type = "string"
-
-[[describeSKIP.args]]
-type = "function"
-
-[[expect.args]]
-type = "any"
-
-[[FIXME.args]]
-type = "string"
-required = false
+[itSKIP]
+args = [
+    { type = "string" },
+    { type = "function" },
+]
 
 [FOCUS]
 args = []
 
-[[it.args]]
-type = "string"
-
-[[it.args]]
-type = "function"
-
-[[itFIXME.args]]
-type = "string"
-
-[[itFIXME.args]]
-type = "function"
-
-[[itFOCUS.args]]
-type = "string"
-
-[[itFOCUS.args]]
-type = "function"
-
-[[itSKIP.args]]
-type = "string"
-
-[[itSKIP.args]]
-type = "function"
-
 [SKIP]
 args = []
+
+[HACK_NO_XPCALL]
+args = []
+
+[describeFOCUS]
+args = [
+    { type = "string" },
+    { type = "function" },
+]
+
+[describeSKIP]
+args = [
+    { type = "string" },
+    { type = "function" },
+]
+
+[beforeAll]
+args = [
+    { type = "function" },
+]
+
+[beforeEach]
+args = [
+    { type = "function" },
+]
+
+[afterEach]
+args = [
+    { type = "function" },
+]
+
+[afterAll]
+args = [
+    { type = "function" },
+]
+
+[expect]
+args = [
+    { type = "any" },
+]

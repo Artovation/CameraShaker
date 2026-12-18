@@ -1,0 +1,30 @@
+{
+	"name": "World1 World",
+	"tree": {
+		"$className": "DataModel",
+		"Workspace": {
+			"$path": "../../worlds/world1/Workspace",
+			"$properties": {
+				"Attributes": {"World": {"String": "World1"}},
+				"LevelOfDetail": "Automatic",
+				"LuauTypeCheckMode": "Strict",
+				"ModelStreamingMode": "Default"
+			}
+		},
+		"Lighting": {
+			"$path": "../../worlds/world1/Lighting",
+			"$properties": {
+				"Ambient": [0.275, 0.275, 0.275],
+				"Brightness": 3,
+				"EnvironmentDiffuseScale": 1,
+				"EnvironmentSpecularScale": 1,
+				"GeographicLatitude": 0,
+				"GlobalShadows": true,
+				"LightingStyle": "Soft",
+				"OutdoorAmbient": [0.275, 0.275, 0.275],
+				"Technology": "ShadowMap",
+				"TimeOfDay": "14:30:00"
+			}
+		}
+	}
+}

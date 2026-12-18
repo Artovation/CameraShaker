@@ -1,0 +1,35 @@
+{
+  "name": "CameraShaker Playground",
+  "tree": {
+    "$path": "placeConfigs/worlds/world1.project.json",
+    "ReplicatedStorage": {
+      "Packages": {
+        "$className": "Folder",
+        "$path": {
+          "optional": "Packages"
+        },
+        "CameraShaker": {
+          "$path": "src"
+        }
+      },
+      "DevPackages": {
+        "$path": "DevPackages"
+      },
+      "Tests": {
+        "$path": "tests"
+      }
+    },
+    "ServerScriptService": {
+      "Playground": {
+        "$path": "playground/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Playground": {
+          "$path": "playground/client"
+        }
+      }
+    }
+  }
+}

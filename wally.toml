@@ -2,11 +2,16 @@
 name = "cloud-entertainment/camerashaker"
 description = "Camera shaker module, ported from Unity"
 version = "1.0.3"
-registry = "https://github.com/Cloud-Entertainment/wally-index"
+license = "MIT"
+registry = "https://github.com/Artovation/wally-index"
 realm = "shared"
-exclude = ["wally.exe"]
+exclude = ["*"]
+include = ["wally.toml", "default.project.json", "src", "src/**"]
 
 [dependencies]
 
 [dev-dependencies]
 TestEZ = "roblox/testez@0.4.1"
+
+[place]
+shared-packages = "game.ReplicatedStorage.Packages"
