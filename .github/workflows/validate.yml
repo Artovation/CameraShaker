@@ -1,10 +1,28 @@
 name: Validate package
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
   validate:
-    uses: Artovation/Package-Template/.github/workflows/package.yml@main
-    secrets:
-      REPO_ACCESS_TOKEN: ${{ secrets.REPO_ACCESS_TOKEN }}
-      WALLY_AUTH: ${{ secrets.WALLY_AUTH }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: ok-nick/setup-aftman@v0.4.2
+        with:
+          token: ${{ github.token }}
+      - name: Install TestEZ from the public registry
+        run: |
+          sed -i 's|Artovation/wally-index|UpliftGames/wally-index|' wally.toml
+          wally install
+          git restore wally.toml
+          git diff --exit-code -- wally.lock
+      - name: Validate package
+        run: |
+          bash tools/check-types.sh
+          git ls-files -z -- '*.lua' '*.luau' | xargs -0 selene
+          rojo build playground.project.json -o "$RUNNER_TEMP/playground.rbxl"
+          wally package --output "$RUNNER_TEMP/package.zip"
+          unzip -t "$RUNNER_TEMP/package.zip"
+          unzip -p "$RUNNER_TEMP/package.zip" src/LICENSE | cmp - src/LICENSE
