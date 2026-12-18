@@ -1,7 +1,7 @@
 [package]
 name = "cloud-entertainment/camerashaker"
 description = "Camera shaker module, ported from Unity"
-version = "1.0.3"
+version = "1.0.4"
 license = "MIT"
 registry = "https://github.com/Artovation/wally-index"
 realm = "shared"
